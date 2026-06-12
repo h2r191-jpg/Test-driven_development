@@ -25,16 +25,14 @@ public class PhoneBook {
     }
 
     public String findByNumber(String number) {
-        return numberToName.get(number);
+        return null;
     }
 
     public String findByName(String name) {
-        return nameToNumber.get(name);
+        return null;
     }
 
     public void printAllNames() {
-        for (String name : nameToNumber.keySet()) {
-            System.out.println(name);
-        }
     }
+
 }
